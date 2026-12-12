@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <rect width="48" height="48" rx="12" fill="#1c2526"/>
+  <text
+    x="23"
+    y="36"
+    fill="#c9f277"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-size="35"
+    font-weight="700"
+    text-anchor="middle"
+  >S</text>
+  <circle cx="36" cy="34" r="2.5" fill="#c9f277"/>
+</svg>
